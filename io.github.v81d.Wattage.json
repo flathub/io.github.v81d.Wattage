@@ -1,7 +1,7 @@
 {
     "id" : "io.github.v81d.Wattage",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "50",
+    "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",
     "command" : "wattage",
     "finish-args" : [
@@ -19,8 +19,8 @@
                 {
                     "type" : "git",
                     "url": "https://github.com/v81d/wattage",
-                    "tag": "1.5.2",
-                    "commit": "304d964f87fea614bfed3bc200ca686b65a2b5d7"
+                    "tag": "1.6.0",
+                    "commit": "933257e32052694b533424f52396ffad9d0e8753"
                 }
             ]
         }
